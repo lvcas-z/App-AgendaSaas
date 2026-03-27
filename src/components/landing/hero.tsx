@@ -12,12 +12,6 @@ export function Hero() {
 
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="mx-auto max-w-4xl text-center">
-                    {/* Badge */}
-                    <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 mb-8">
-                        <span className="h-2 w-2 rounded-full bg-accent animate-pulse" />
-                        <span className="text-sm text-muted-foreground">Nueva funcionalidad: Integraciones con IA</span>
-                        <ArrowRight className="h-3 w-3 text-muted-foreground" />
-                    </div>
 
                     {/* Headline */}
                     <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground text-balance">
@@ -29,44 +23,15 @@ export function Hero() {
                     {/* Subheadline */}
                     <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto text-pretty leading-relaxed">
                         La plataforma de agenda inteligente que transforma la manera en que organizas tu día.
-                        Aumenta tu productividad y nunca más olvides una cita importante.
+                        Aumenta tu productividad y hazle un seguimiento a todos tus logros.
                     </p>
 
                     {/* CTA Buttons */}
                     <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
                         <Button size="lg" className="w-full sm:w-auto gap-2 text-base">
-                            Comenzar Gratis
+                            Comenzar
                             <ArrowRight className="h-4 w-4" />
                         </Button>
-                        <Button size="lg" variant="outline" className="w-full sm:w-auto gap-2 text-base">
-                            <Play className="h-4 w-4" />
-                            Ver Demo
-                        </Button>
-                    </div>
-
-                    {/* Stats */}
-                    <div className="mt-16 grid grid-cols-3 gap-8 md:gap-16">
-                        <div className="flex flex-col items-center">
-                            <div className="flex items-center gap-2 text-accent mb-2">
-                                <Users className="h-5 w-5" />
-                            </div>
-                            <span className="text-2xl md:text-3xl font-bold text-foreground">50K+</span>
-                            <span className="text-sm text-muted-foreground">Usuarios activos</span>
-                        </div>
-                        <div className="flex flex-col items-center">
-                            <div className="flex items-center gap-2 text-accent mb-2">
-                                <Calendar className="h-5 w-5" />
-                            </div>
-                            <span className="text-2xl md:text-3xl font-bold text-foreground">2M+</span>
-                            <span className="text-sm text-muted-foreground">Eventos creados</span>
-                        </div>
-                        <div className="flex flex-col items-center">
-                            <div className="flex items-center gap-2 text-accent mb-2">
-                                <Clock className="h-5 w-5" />
-                            </div>
-                            <span className="text-2xl md:text-3xl font-bold text-foreground">98%</span>
-                            <span className="text-sm text-muted-foreground">Tiempo ahorrado</span>
-                        </div>
                     </div>
                 </div>
 
